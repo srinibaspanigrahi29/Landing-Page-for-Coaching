@@ -1,0 +1,17 @@
+{
+  "name": "nexa-course-registration-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create nexa_course_db",
+    "db:migrate:local": "wrangler d1 migrations apply nexa_course_db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply nexa_course_db --remote",
+    "db:query:remote": "wrangler d1 execute nexa_course_db --remote --command",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
