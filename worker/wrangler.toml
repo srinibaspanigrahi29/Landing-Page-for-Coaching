@@ -3,7 +3,7 @@ main = "src/index.mjs"
 compatibility_date = "2026-12-08"
 
 [[d1_databases]]
-binding = "nexa_course_db"
+binding = "DB"
 database_name = "nexa_course_db"
 database_id = "39357132-4cdb-4f8e-9795-2b03998105af"
 migrations_dir = "migrations"
