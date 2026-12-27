@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course RAG Chat Demo</title>
+    <link rel="stylesheet" href="./chat-widget.css">
+  </head>
+  <body>
+    <main style="max-width: 760px; margin: 80px auto; padding: 24px; font-family: Arial, sans-serif;">
+      <h1>Introduction to Product Management</h1>
+      <p>This page demonstrates the embeddable course chat widget.</p>
+    </main>
+    <script>
+      window.NEXA_CHAT_CONFIG = {
+        apiEndpoint: "http://127.0.0.1:8000/api/chat"
+      };
+    </script>
+    <script src="./chat-widget.js"></script>
+  </body>
+</html>

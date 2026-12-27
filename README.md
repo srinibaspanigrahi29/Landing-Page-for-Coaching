@@ -162,3 +162,16 @@ npx wrangler d1 execute nexa_course_db --remote --command "SELECT COUNT(*) AS to
 Run `npm test` in `worker/` for the local API tests. These cover successful parameterized insertion, required fields, email and phone validation, exact-origin CORS/preflight, oversized bodies, rate limiting, database errors, and rejection of read/unknown routes. A real deployed D1 insert, Dashboard query, duplicate-click browser behavior, and browser cross-origin submission must be verified after configuring your Cloudflare account, live landing-page origin, database ID, and Worker URL; they cannot be confirmed from this repository alone.
 
 The frontend's existing design, fields, labels, options, and CSS are intentionally unchanged.
+
+## Course RAG chatbot
+
+The optional FastAPI RAG chatbot lives in `course-rag-chatbot/`:
+
+- `course_docs/` - approved course overview, syllabus, fees, and FAQ content.
+- `backend/ingest.py` - offline Markdown chunking and local embedding ingestion.
+- `backend/main.py` - FastAPI `/api/chat` and `/api/health` endpoints.
+- `frontend/chat-widget.css` and `frontend/chat-widget.js` - embeddable landing-page widget.
+- `.env.example` - environment variable template.
+- `README.md` - local setup and deployment instructions.
+
+The landing page uses `http://127.0.0.1:8000/api/chat` for local development. Replace it with the deployed HTTPS chat API URL before publishing the production landing page. Never put the Gemini API key in frontend code; configure it as a backend environment secret.

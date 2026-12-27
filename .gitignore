@@ -1,0 +1,6 @@
+.env
+course-rag-chatbot/.env
+course-rag-chatbot/vector_store/
+course-rag-chatbot/.venv/
+**/__pycache__/
+*.pyc

@@ -27,6 +27,7 @@
   />
 
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="course-rag-chatbot/frontend/chat-widget.css" />
 </head>
 <body>
   <a class="skip-link" href="#home">Skip to main content</a>
@@ -836,5 +837,11 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script>
+    window.NEXA_CHAT_CONFIG = {
+      apiEndpoint: "http://127.0.0.1:8000/api/chat"
+    };
+  </script>
+  <script src="course-rag-chatbot/frontend/chat-widget.js"></script>
 </body>
 </html>
